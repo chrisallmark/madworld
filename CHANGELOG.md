@@ -1,3 +1,9 @@
+## [1.0.5](https://github.com/chrisallmark/madworld/compare/v1.0.4...v1.0.5) (2026-12-06)
+
+### Bug Fixes
+
+* **ui:** restore splash styles in production ([5457469](https://github.com/chrisallmark/madworld/commit/5457469c956b57b40a55a2f835917c4a344cbe56))
+
 ## [1.0.4](https://github.com/chrisallmark/madworld/compare/v1.0.3...v1.0.4) (2026-07-29)
 
 ## [1.0.3](https://github.com/chrisallmark/madworld/compare/v1.0.2...v1.0.3) (2026-06-02)

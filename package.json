@@ -1,6 +1,6 @@
 {
   "name": "madworld",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "private": true,
   "browser": {
     "fs": false
