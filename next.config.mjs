@@ -31,6 +31,7 @@ const securityHeaders = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: "standalone",
+  compiler: { styledComponents: true },
   reactStrictMode: true,
   async headers() {
     return [
