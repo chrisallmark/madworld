@@ -12,6 +12,8 @@ In a blatant act of copyright infringement, this application plays randomised tr
 
 ## Install Package Dependencies
 
+Use Node.js 26.13 or later within the 26.x line to match the release workflow, and pnpm 12.26.0 as pinned in `package.json`.
+
 ```
 pnpm install
 git submodule update --init --recursive
@@ -33,7 +35,7 @@ Run in watch mode with `pnpm test:watch`.
 
 ## Production Build
 
-Requires four AWS environment variables to serve audio/video from S3:
+Set the following environment variables when starting the production server. The server uses them to list audio in S3 and resolve media URLs.
 
 ```
 AWS_ACCESS_KEY_ID=...
@@ -63,7 +65,7 @@ docker run -p 3000:3000 \
   madworld
 ```
 
-The image uses `node:22-slim` and Next.js standalone output. Audio/video assets are served from S3 at runtime — they are not baked into the image.
+The image uses `node:26-alpine` and Next.js standalone output. Audio/video assets are served from S3 at runtime — they are not baked into the image.
 
 ## Commits & releases
 
