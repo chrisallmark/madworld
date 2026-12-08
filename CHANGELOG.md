@@ -1,3 +1,9 @@
+## [1.0.9](https://github.com/chrisallmark/madworld/compare/v1.0.8...v1.0.9) (2026-12-08)
+
+### Bug Fixes
+
+* address vulnerabilities ([a5720ca](https://github.com/chrisallmark/madworld/commit/a5720ca5bd1c8ba56288d8a6f9a5bbfaa133ed40))
+
 ## [1.0.8](https://github.com/chrisallmark/madworld/compare/v1.0.7...v1.0.8) (2026-12-08)
 
 ### Bug Fixes
