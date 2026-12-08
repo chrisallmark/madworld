@@ -1,3 +1,9 @@
+## [1.0.8](https://github.com/chrisallmark/madworld/compare/v1.0.7...v1.0.8) (2026-12-08)
+
+### Bug Fixes
+
+* package bump ([d4c7720](https://github.com/chrisallmark/madworld/commit/d4c7720e6a4f4a6bcec6bc70805dd36e9d6d792d))
+
 ## [1.0.7](https://github.com/chrisallmark/madworld/compare/v1.0.6...v1.0.7) (2026-12-08)
 
 ### Bug Fixes
