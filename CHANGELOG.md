@@ -1,3 +1,9 @@
+## [1.0.7](https://github.com/chrisallmark/madworld/compare/v1.0.6...v1.0.7) (2026-12-08)
+
+### Bug Fixes
+
+* update dockerfile ([045219f](https://github.com/chrisallmark/madworld/commit/045219f8f4073169ff54c76e26ce76553318aa4f))
+
 ## [1.0.6](https://github.com/chrisallmark/madworld/compare/v1.0.5...v1.0.6) (2026-12-08)
 
 ### Bug Fixes
